@@ -17,7 +17,7 @@ This wiki is set up for all participants to use, read and edit. All you need is 
 If you are registered for the hack week, please take a minute to do the following:
 
 - Add your name to the [Participant's List](Participants) page
-- Have an idea for a project to collaborate on? Add it to the [Hackpad]()
+- Have an idea for a project to collaborate on? Add it to the [Hackpad](https://hackpad.com/Astro-Hack-Week-2015-Hack-Index-RLfELNMgCSC)
 - New to hacking? There's some guidance [here](HackingCentral)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](Breakouts) page
 - Interested in New York night life? Add an idea to the [Evening Outings](Evening-Outing-Ideas) page
