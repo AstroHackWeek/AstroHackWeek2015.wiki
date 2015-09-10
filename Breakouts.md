@@ -1,0 +1,20 @@
+# Breakout Session Ideas
+
+Are you an expert on a topic that we're not covering in the morning sessions? Would you like a chance to share this expertise with others during our afternoon unconference times? Feel free to list your name and your topic here, as well as what time during the week you'd like to break out. There is nothing else scheduled during the afternoon hack times, so feel free!
+
+* Your Idea Here. **Your Name Here**
+
+* Your Idea Here. **Your Name Here**
+
+
+
+### Last year's breakouts:
+
+Here are some of the breakouts that happened at last year's Astro Hack Week.
+
+* Intro to [Julia](http://julialang.org/) programming language. Could be a brief overview or a more
+  in-depth tutorial. **Kyle Barbary**
+
+* Breakout on visualization with [D3](http://d3js.org/) and [MPLD3](http://mpld3.github.io/) **Jake VanderPlas**
+
+* Demo / Intro to [Astropy](http://astropy.org/) - same as above, could be a brief overview or more in-depth. **Adrian Price-Whelan**
