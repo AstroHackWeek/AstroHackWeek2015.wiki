@@ -1,6 +1,6 @@
 Your one stop shop for all your hacking needs.
 
-# Getting Started
+## Getting Started
 
 * Who are you going to hack with? Here's [the list of your fellow hackers](Participants)
 * What are you going to work on?
@@ -8,7 +8,7 @@ Your one stop shop for all your hacking needs.
   * Here's [what's already in progress]()
 * New to hacking? [Read this](The-Hackers-Guide-to-Hacking)
 
-# Schedule
+## Schedule
 
 * Meet every day at **1:30pm** in [LOCATION TBD]() ([map](http://maps.google.com)). Sessions begin with a short daily **"stand-up"** - everyone stands up, and takes it in turn to state what they are going to work on, and perhaps what they want to achieve, and then also what their biggest roadblock is. No discussion, just statements - if you can help someone out, remember who they are and go find them later.
 
@@ -20,7 +20,7 @@ Your one stop shop for all your hacking needs.
 
 * In the final wrap-up on Friday, *everyone presents*. This means you will need to have whatever you want to show logged on the hackpad and/or checked in! And if you just want to say what you got out of the week, that's cool too. Note that Friday's wrap-up is a **celebration** :-)
 
-# Resources
+## Resources
 
 * We'll keep track of all projects on the **[Astro Hack Week 2015 Hackpad]()**. Sign up, log in, play around. Each hack needs its own page: as your hack gets going, make a page and log your progress.
 
