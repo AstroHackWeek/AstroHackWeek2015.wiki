@@ -1,4 +1,3 @@
-# Participants
 
 We currently have about XX confirmed participants: we've asked each confirmed attendee to add their own name and affiliation to this list. Feel free to add any relevant information you'd like to share with others!
 
