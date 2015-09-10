@@ -7,3 +7,4 @@ We currently have about XX confirmed participants: we've asked each confirmed at
 - Daniela Huppenkothen (NYU)
 - [Phil Marshall](http://www.slac.stanford.edu/~pjm) (SLAC) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/drphilmarshall/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/drphilmarshall/)
 - [Kyle Barbary](http://kbarbary.github.io/) (UC Berkeley) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/kbarbary/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/kylebarbary/)
+- [Laura Norén] (NYU) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/lauranoren/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/digitalFlaneuse/)
