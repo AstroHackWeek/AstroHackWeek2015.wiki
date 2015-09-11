@@ -7,6 +7,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.github.io
 ### Quick Info
 - This will take place **Mon-Thu** in **room 905/907** at the **Kimmel Center** for University Life (http://www.openstreetmap.org/way/155075464 - entrance is in Washington Square South; take the lift to the 9th floor). **Note**: On **Friday**, we will be in a **different location**: we will be in the **Graduate Exchange Space** of the **Bobst Library** (10th floor, http://www.openstreetmap.org/way/248166208), which is right next to the Kimmel Center. Enter from Washington Square South. You will not be able to get through the turnstiles, but the security guard will have a list of names of all participants. 
 - Doors open at 8:30am each morning (Monday-Friday), and we will start the morning sessions at 9:00am sharp
+- The schedule for Astro Hack Week 2015 can be found on the [Programme](Programme) page
 - If you're around Sunday evening Sept 14, we will have an informal meetup at [venue TBD]() ([map](http://maps.google.com)), so plan to come by and say hello!
 - For information on wireless access, you can either use Eduroam, if it's available to you, or we'll give you guest access to the NYU network on the first day.
 
