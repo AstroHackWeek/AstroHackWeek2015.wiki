@@ -7,7 +7,7 @@
 * Example of bar with wifi. Provide details and map, please!
 
 
-With the exception of XXXday, each evening during the week will be free, and we encourage you to take advantage of all New York has to offer.
+With the exception of Thursday, Oct 1, each evening during the week will be free, and we encourage you to take advantage of all New York has to offer.
 
 If you'd like to lead a group on any evening excursions, please list your ideas below!
 
@@ -21,6 +21,15 @@ If you'd like to lead a group on any evening excursions, please list your ideas 
 ## Sunday
 
 - Informal meetup plan goes here.
+
+Potential bars:
+- http://west3rdcommon.com/ 
+Map: https://goo.gl/maps/D9mn9
+Hogg's group has hung out here in the past; I don't know whether they have wifi, though; I can go past  and check. 
+- http://phebesnyc.com/ 
+Map: http://www.openstreetmap.org/node/1108561376
+Another bar that Hogg's group has hung out in the past. Again, no clue about wifi; I can go past and check.
+
 
 ## Monday
 
