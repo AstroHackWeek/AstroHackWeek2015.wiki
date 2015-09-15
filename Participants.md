@@ -18,4 +18,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Andrew Hearin](http://www.astro.yale.edu/aphearin) (Yale) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/aphearin) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/aphearin)
 - [Nina Hernitschek](http://www.techfreaq.de) (MPIA)
 - Tobias Buck (MPIA)
-- Yi-Hao Su (IANCU, Taiwan/UMD) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/YihaoSu) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/YihaoSu)
+- [Yi-Hao Su](http://www.astro.ncu.edu.tw/~yhsu/yhsu/cv/) (IANCU, Taiwan/UMD) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/YihaoSu) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/YihaoSu)
