@@ -19,3 +19,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Nina Hernitschek](http://www.techfreaq.de) (MPIA)
 - Tobias Buck (MPIA)
 - [Yi-Hao Su](http://www.astro.ncu.edu.tw/~yhsu/yhsu/cv/) (IANCU, Taiwan/UMD) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/YihaoSu) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/YihaoSu)
+- [Doug Finkbeiner](http://nebel.rc.fas.harvard.edu/dfink/) (Harvard) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/dfink) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/dpfink)
