@@ -23,3 +23,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Mario Bonamigo](http://people.lam.fr/bonamigo.mario/) (Laboratoire d'Astrophysique de Marseille) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/marioaieie) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/marioaieie)
 - Katalin Takats (Universidad Andres Bello) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/ktakats)
 - Gilles Louppe (NYU / CERN) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/glouppe) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/glouppe)
+- Nicole Schanche (SAO)
