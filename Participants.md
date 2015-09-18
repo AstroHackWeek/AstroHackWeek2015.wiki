@@ -26,3 +26,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Nicole Schanche (SAO)
 - Maria Elidaiana da S. Pereira (Centro Brasileiro de Pesquisas Físicas) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/MariaElidaiana) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/MariaElidaiana)
 - [Simeon Bird](http://www.contrib.andrew.cmu.edu/~sbird/) (Johns Hopkins) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/sbird)
+- [Michelle Lochner](http://www.ucl.ac.uk/star/people/mlochner) (University College London) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/MichelleLochner) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/doc__loc/)
