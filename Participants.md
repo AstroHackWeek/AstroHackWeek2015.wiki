@@ -24,3 +24,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Katalin Takats (Universidad Andres Bello) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/ktakats)
 - Gilles Louppe (NYU / CERN) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/glouppe) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/glouppe)
 - Nicole Schanche (SAO)
+- Maria Elidaiana da S. Pereira (Centro Brasileiro de Pesquisas Físicas) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/MariaElidaiana) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/MariaElidaiana)
