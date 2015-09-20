@@ -28,3 +28,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Simeon Bird](http://www.contrib.andrew.cmu.edu/~sbird/) (Johns Hopkins) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/sbird)
 - [Michelle Lochner](http://www.ucl.ac.uk/star/people/mlochner) (University College London) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/MichelleLochner) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/doc__loc/)
 - João Faria (Institute of Astrophysics and Space Sciences, Porto) [![GitHub icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/j-faria) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/astroaware/)
+- [Thales Gutcke](http://www2.mpia-hd.mpg.de/~thales) (MPIA, Heidelberg)
