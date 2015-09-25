@@ -33,3 +33,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Rutger van Haasteren (Caltech/JPL) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/vhaasteren)
 - Stephen Taylor (Caltech/JPL) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/stevertaylor)
 - Rebecca Tippens (University of Texas at Austin) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/Doctorhoenikker) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/DoctorHoenikker)
+- [Bhaskar Agarwal](http://www.bhaskaragarwal.com) (Yale University)
