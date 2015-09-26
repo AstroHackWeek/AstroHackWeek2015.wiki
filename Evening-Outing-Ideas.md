@@ -20,15 +20,9 @@ If you'd like to lead a group on any evening excursions, please list your ideas 
 
 ## Sunday
 
-- Informal meetup plan goes here.
+On Sunday (Sep 27), we'll have an informal meet-up at West 3rd Common (map: https://goo.gl/maps/D9mn9 ) for those who are in New York already and want to hang out.
+We'll be there from 7 pm, so if you're around, come and join us for a drink and a chat!
 
-Potential bars:
-- http://west3rdcommon.com/ 
-Map: https://goo.gl/maps/D9mn9
-Hogg's group has hung out here in the past; I don't know whether they have wifi, though; I can go past  and check. 
-- http://phebesnyc.com/ 
-Map: http://www.openstreetmap.org/node/1108561376
-Another bar that Hogg's group has hung out in the past. Again, no clue about wifi; I can go past and check.
 
 
 ## Monday
