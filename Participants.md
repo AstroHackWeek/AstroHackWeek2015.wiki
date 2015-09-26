@@ -36,4 +36,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Bhaskar Agarwal](http://www.bhaskaragarwal.com) (Yale University)
 - Carolina Nunez (Princeton / Pontificia Universidad Catolica de Chile)
 - [Saurabh Jha](http://www.physics.rutgers.edu/~saurabh) (Rutgers University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/saurabhwjha/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/_sublunar_/)
-- [Eric Ford](http://www.personal.psu.edu/~ebf11/) (Penn State)[![github icon] (https://github.com/eford/)
+- [Eric Ford](http://www.personal.psu.edu/~ebf11/) (Penn State)[![github icon] (https://github.com/eford/)]
