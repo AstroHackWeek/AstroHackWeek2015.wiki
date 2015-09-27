@@ -6,7 +6,7 @@ Your one stop shop for all your hacking needs.
 * What are you going to work on?
   * Here's [the list of hack ideas](https://hackpad.com/Astro-Hack-Week-2015-Hack-Index-RLfELNMgCSC)
   * Here's [the collection of the hacks already in progress](https://hackpad.com/ep/group/AAOQwyQhitb)
-* New to hacking? [Read this](The-Hackers-Guide-to-Hacking)
+* New to hacking? [Read this](The-Hacker's-Guide-to-Hacking)
 
 ## Schedule
 
