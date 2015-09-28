@@ -45,3 +45,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Scott Fleming (Space Telescope Science Institute) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/scfleming)
 - [Susana Eyheramendy] (http://www.mat.puc.cl/~susana) (Pontificia Universidad Catolica de Chile) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/susanaeyheramendy) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/suseyheram)
 - [Boris Leistedt] (http://www.ixkael.com) (New York University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/ixkael) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/ixkael)
+- [Vino Sangaralingam](University of Montreal)[![github icon]
