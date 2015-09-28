@@ -6,7 +6,7 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
   in-depth tutorial on specific topic. (Eric Ford volunteers, but only for Tuesday afternoon. Anyone else want to volunteer for another day or a follow-up?  Maybe Kyle Barbary?)
 Julia Your Idea Here. **Your Name Here**
 
-* Intro to [profiling python](https://docs.python.org/2/library/profile.html). From a question during the intro session: "is it faster to do x*x or x**2?", answer: don't assume, profile! (John Parejko)
+* Intro to [profiling python](https://docs.python.org/2/library/profile.html). From a question during the intro session: "is it faster to do `x*x` or `x**2`?", answer: don't assume, profile! (John Parejko)
 
 * [TOPCAT](http://www.star.bris.ac.uk/~mbt/topcat/) and [STILTS](http://www.star.bris.ac.uk/~mbt/stilts/) let you load, explore, and visualize tables easily both through a GUI and on the command line. (Tina Peters)
 
