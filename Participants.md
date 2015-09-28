@@ -1,4 +1,4 @@
-
+1. 
 We currently have about 50 confirmed participants: we've asked each confirmed attendee to add their own name and affiliation to this list. Feel free to add any relevant information you'd like to share with others!
 
 ## Astro Hack Week 2015 Participant List
@@ -40,3 +40,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Herman Marshall](http://space.mit.edu/home/hermanm/) (MIT)
 - [Stuart Geiger](http://stuartgeiger.com) (Ethnographer at Berkeley Institute for Data Science) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/staeiou/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/staeiou/)
 - [Taisiya Kopytova](http://www.mpia.de/homes/kopytova/) (MPIA) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/duisiya) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/duisiya/)
+* Nick Gorgone (George Washington University)
