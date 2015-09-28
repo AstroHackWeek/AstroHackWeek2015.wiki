@@ -8,6 +8,8 @@ Julia Your Idea Here. **Your Name Here**
 
 * Intro to [profiling python](https://docs.python.org/2/library/profile.html). From a question during the intro session: "is it faster to do x*x or x**2?", answer: don't assume, profile! (John Parejko)
 
+* [TOPCAT](http://www.star.bris.ac.uk/~mbt/topcat/) and [STILTS](http://www.star.bris.ac.uk/~mbt/stilts/) let you load, explore, and visualize tables easily both through a GUI and on the command line. (Tina Peters)
+
 * Your Idea Here. **Your Name Here**
 
 
