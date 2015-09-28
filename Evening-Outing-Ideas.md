@@ -23,9 +23,9 @@ If you'd like to lead a group on any evening excursions, please list your ideas 
 On Sunday (Sep 27), we'll have an informal meet-up at West 3rd Common (map: https://goo.gl/maps/D9mn9 ) for those who are in New York already and want to hang out.
 We'll be there from 7 pm, so if you're around, come and join us for a drink and a chat!
 
-
-
 ## Monday
+
+Those who want to keep hacking, we recommend Phebe's (http://www.phebesnyc.com/) at Bowery and W 4th St.  They have semi-acceptable wifi and a semi-acceptable happy hour!
 
 ## Tuesday
 
