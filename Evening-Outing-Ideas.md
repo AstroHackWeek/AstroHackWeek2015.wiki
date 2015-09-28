@@ -25,7 +25,7 @@ We'll be there from 7 pm, so if you're around, come and join us for a drink and 
 
 ## Monday
 
-Those who want to keep hacking, we recommend Phebe's (http://www.phebesnyc.com/) at Bowery and W 4th St.  They have semi-acceptable wifi and a semi-acceptable happy hour!
+For those who want to keep hacking, we recommend Phebe's (http://www.phebesnyc.com/) at Bowery and W 4th St.  They have semi-acceptable wifi and a semi-acceptable happy hour!
 
 ## Tuesday
 
