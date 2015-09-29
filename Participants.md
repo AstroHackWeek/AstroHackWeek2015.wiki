@@ -47,3 +47,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Boris Leistedt] (http://www.ixkael.com) (New York University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/ixkael) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/ixkael)
 - [Vino Sangaralingam] (https://craq-astro.ca/un_membre_en.php?id=VinothiniSangaralingam)(University of Montreal)[![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/astrocrazy)
 - Tina Peters (Drexel University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/cmp346)
+- Adam Miller (JPL) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/adamamiller)
