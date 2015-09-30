@@ -13,9 +13,6 @@ If you'd like to lead a group on any evening excursions, please list your ideas 
 
 ## Undesignated Ideas
 
-- Brewer would enjoy going to a karaoke bar (either public or private booth) one night. However, I understand this isn't everybody's cup of tea, so I wouldn't be that upset if it doesn't happen. Kopytova would join for karaoke! BB: Perhaps Thursday night?
-
-
 
 ## Sunday
 
@@ -31,5 +28,8 @@ For those who want to keep hacking, we recommend Phebe's (http://www.phebesnyc.c
 ## Wednesday
 
 ## Thursday
+
+Thursday evening (after the panel & drinks) a few of us (so far Brewer & Kopytova) are thinking of going to karaoke BOHO on West 4th Street.
+
 
 ## Friday
