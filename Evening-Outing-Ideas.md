@@ -13,9 +13,8 @@ If you'd like to lead a group on any evening excursions, please list your ideas 
 
 ## Undesignated Ideas
 
-- Brewer would enjoy going to a karaoke bar (either public or private booth) one night. However, I understand this isn't everybody's cup of tea, so I wouldn't be that upset if it doesn't happen.
+- Brewer would enjoy going to a karaoke bar (either public or private booth) one night. However, I understand this isn't everybody's cup of tea, so I wouldn't be that upset if it doesn't happen. Kopytova would join for karaoke! BB: Perhaps Thursday night?
 
-- Kopytova would join for karaoke!
 
 
 ## Sunday
