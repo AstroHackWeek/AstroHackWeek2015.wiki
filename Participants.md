@@ -49,3 +49,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Tina Peters (Drexel University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/cmp346)
 - Adam Miller (JPL) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/adamamiller)
 - Robel Geda (Rutgers University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/robelgeda)
+- [Abigail Stevens](http://abigailstevens.com) (U. of Amsterdam) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/abigailstev/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/abigailstev/)
